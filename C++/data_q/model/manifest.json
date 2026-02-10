@@ -1,0 +1,63 @@
+{
+  "source_dir": "new_model_data",
+  "dest_dir": "q8_model_data",
+  "note": "Weights int8 (per-out), biases int32 using s_b = s_w * s_x. Filenames preserved.",
+  "layers": {
+    "conv2d": {
+      "weight_file": "conv2d_weights.bin",
+      "bias_file": "conv2d_bias.bin",
+      "weight_scale": 419.3088582098988,
+      "input_act_scale": 241.09462,
+      "zero_point": -114
+    },
+    "conv2d_1": {
+      "weight_file": "conv2d_1_weights.bin",
+      "bias_file": "conv2d_1_bias.bin",
+      "weight_scale": 260.8992077660963,
+      "input_act_scale": 98.371681,
+      "zero_point": -4
+    },
+    "conv2d_2": {
+      "weight_file": "conv2d_2_weights.bin",
+      "bias_file": "conv2d_2_bias.bin",
+      "weight_scale": 183.42577326208328,
+      "input_act_scale": 50.483753,
+      "zero_point": -3
+    },
+    "conv2d_3": {
+      "weight_file": "conv2d_3_weights.bin",
+      "bias_file": "conv2d_3_bias.bin",
+      "weight_scale": 234.51324444962967,
+      "input_act_scale": 74.537079,
+      "zero_point": -2
+    },
+    "conv2d_4": {
+      "weight_file": "conv2d_4_weights.bin",
+      "bias_file": "conv2d_4_bias.bin",
+      "weight_scale": 236.64045885476003,
+      "input_act_scale": 66.887985,
+      "zero_point": -4
+    },
+    "conv2d_5": {
+      "weight_file": "conv2d_5_weights.bin",
+      "bias_file": "conv2d_5_bias.bin",
+      "weight_scale": 248.70011854276902,
+      "input_act_scale": 59.826092,
+      "zero_point": -7
+    },
+    "dense": {
+      "weight_file": "dense_weights.bin",
+      "bias_file": "dense_bias.bin",
+      "weight_scale": 227.76791452790815,
+      "input_act_scale": 39.367691,
+      "zero_point": -7
+    },
+    "dense_1": {
+      "weight_file": "dense_1_weights.bin",
+      "bias_file": "dense_1_bias.bin",
+      "weight_scale": 95.91284026290671,
+      "input_act_scale": 20.665663,
+      "zero_point": -11
+    }
+  }
+}

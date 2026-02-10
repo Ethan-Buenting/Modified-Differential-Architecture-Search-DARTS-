@@ -1,0 +1,8 @@
+# ignore our python venvs
+prj_venv/
+.venv/
+venv/
+cpre5870_final_project/
+C++/perf.data/
+C++/perf.data.old
+Python/data/
