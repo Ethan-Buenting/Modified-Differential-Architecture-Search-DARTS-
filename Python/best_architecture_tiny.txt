@@ -1,0 +1,11 @@
+Layer_ID, Best_Operation, Confidence
+0, std_conv_3x3, 0.2954
+1, max_pool_3x3, 0.3336
+2, skip_connect, 0.4941
+3, skip_connect, 0.3713
+4, max_pool_3x3, 0.8164
+5, std_conv_5x5, 0.2444
+6, skip_connect, 0.6711
+7, max_pool_3x3, 0.4710
+8, std_conv_5x5, 0.3194
+9, max_pool_3x3, 0.7316
